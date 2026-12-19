@@ -1,6 +1,6 @@
 export const SITE = {
   name: "Hamza Hussain Shah",
-  role: "Mobile Application Developer · Flutter & Full-Stack",
+  role: "Software Engineer · Mobile Application Developer · Flutter & Full-Stack",
   email: "hamzahussainshaah@gmail.com",
   whatsapp: "https://wa.me/923175568197",
   github: "https://github.com/hamzahussainshah",
@@ -286,9 +286,10 @@ export type Job = {
 
 export const experience: Job[] = [
   {
-    company: "GST",
+    company: "GST — Abdel Hadi A. Al-Qahtani & Sons (AHQ)",
     role: "Mobile Application Developer",
     period: "Feb 2026 — Present",
+    place: "Riyadh, Saudi Arabia",
     points: [
       "Build and maintain enterprise mobile apps in React Native and Flutter for clients in Saudi Arabia.",
       "FATS (fixed-asset tracking): built features for Zebra RFID and barcode scanning, state in Redux Toolkit persisted on the device, REST API integration, and an English / Arabic (RTL) interface.",
@@ -296,21 +297,32 @@ export const experience: Job[] = [
     ],
   },
   {
-    company: "Patelnex",
+    company: "Petalnex Pvt Ltd",
     role: "Senior Flutter Developer",
-    period: "Sep 2024 — Jan 2026",
+    period: "Sep 2024 — Dec 2025",
     place: "Mansehra, KPK, Pakistan",
     points: [
       "Built client Flutter apps from Figma to release, with Firebase and REST API integration.",
     ],
   },
   {
-    company: "Deventia Tech",
+    company: "DevEntia Tech",
     role: "Junior Flutter Developer",
-    period: "Nov 2023 — Aug 2024",
+    period: "May 2024 — Aug 2024",
     place: "Mansehra, KPK, Pakistan",
     points: [
-      "Built Flutter screens from Figma and wired them to Firebase and REST APIs on client projects.",
+      "Built UI for menu, ordering and reviews, with navigation designed for user satisfaction and retention.",
+      "Used Firebase for secure user registration and data management; optimized features for performance across devices.",
+    ],
+  },
+  {
+    company: "DevEntia Tech",
+    role: "Intern (Flutter Developer)",
+    period: "Nov 2023 — Apr 2024",
+    place: "Mansehra, KPK, Pakistan",
+    points: [
+      "Developed and maintained Flutter apps, including a hospital management system, a quiz app and an authenticator.",
+      "Implemented UI/UX features with the design team, fixed bugs to improve performance, and took part in code reviews.",
     ],
   },
   {

@@ -13,7 +13,7 @@ export function Experience() {
       <ol className="flex flex-col gap-0.5">
         {experience.map((job, i) => (
           <Reveal
-            key={job.company}
+            key={`${job.company}-${job.period}`}
             as="li"
             className="grid grid-cols-1 gap-4 border border-white/[0.07] bg-bg-3 px-7 py-7 hover:border-white/[0.12] md:grid-cols-[220px_1fr] md:gap-10 md:px-10"
           >

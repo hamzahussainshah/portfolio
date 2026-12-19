@@ -18,7 +18,7 @@ export function About() {
           </p>
           <p>
             Since February 2026 I&apos;ve been at{" "}
-            <strong className="font-semibold text-white">GST</strong>, building
+            <strong className="font-semibold text-white">GST</strong> (Abdel Hadi A. Al-Qahtani &amp; Sons) in Riyadh, building
             enterprise mobile apps for clients in Saudi Arabia. I also built
             and released{" "}
             <strong className="font-semibold text-white">Calmo</strong>, a bedtime
