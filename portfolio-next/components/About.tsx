@@ -4,17 +4,28 @@ import { Reveal } from "./Reveal";
 
 export function About() {
   return (
-    <section id="about" className="bg-bg-2 px-6 py-24 md:px-12 md:py-32">
+    <section id="about" className="bg-bg px-6 py-24 md:px-12 md:py-32">
       <SectionHeader label="About" title="Who I Am" />
       <Reveal className="grid grid-cols-1 items-start gap-10 lg:grid-cols-2 lg:gap-20">
         <div className="space-y-5 text-base leading-[1.8] text-muted md:text-[17px]">
           <p>
             I&apos;m <strong className="font-semibold text-white">Hamza Hussain Shah</strong>
-            , a senior mobile developer with{" "}
-            <strong className="font-semibold text-white">4+ years</strong> shipping
+            , a mobile application developer with{" "}
+            <strong className="font-semibold text-white">3+ years</strong> (since November 2023) shipping
             Flutter and React Native apps to the App Store and Play Store —{" "}
             <strong className="font-semibold text-white">20+ products</strong> across
             FinTech, Health, Automotive, Enterprise and AI.
+          </p>
+          <p>
+            Since February 2026 I&apos;ve been at{" "}
+            <strong className="font-semibold text-white">GST</strong>, building
+            enterprise mobile apps for clients in Saudi Arabia. I also built
+            and released{" "}
+            <strong className="font-semibold text-white">Calmo</strong>, a bedtime
+            story app live on the App Store and Google Play in five languages,
+            including Arabic. I work across the stack: Flutter on the client,
+            plus Firebase, Node.js Cloud Functions and REST APIs on the server,
+            with offline-first storage and automated tests.
           </p>
           <p>
             I work with founders and teams who need things <em>actually finished</em>

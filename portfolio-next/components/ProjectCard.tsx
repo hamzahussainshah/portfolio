@@ -57,6 +57,24 @@ export function ProjectCard({ project, index }: Props) {
             </span>
           ))}
         </div>
+        {project.links && project.links.length > 0 && (
+          <div className="relative z-10 mt-7 flex flex-wrap gap-3">
+            {project.links.map((link) => (
+              <a
+                key={link.href}
+                href={link.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded bg-white/[0.06] px-4 py-2.5 text-[12px] font-semibold tracking-[0.04em] text-white transition-colors duration-200 hover:bg-white/[0.12]"
+              >
+                {link.label}
+                <span aria-hidden style={{ color: "var(--proj)" }}>
+                  ↗
+                </span>
+              </a>
+            ))}
+          </div>
+        )}
       </div>
 
       {/* Image showcase */}

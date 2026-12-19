@@ -54,7 +54,7 @@ export function Hero() {
         </p>
 
         <p className="mb-12 max-w-xl text-base leading-[1.75] text-muted opacity-0 animate-fade-up [animation-delay:650ms] md:text-[17px]">
-          4+ years building production Flutter and React Native apps —{" "}
+          3+ years building production Flutter and React Native apps —{" "}
           <span className="text-white">20+ shipped</span> across FinTech, Health,
           Automotive and AI. I take ideas, half-built MVPs and broken codebases
           and turn them into apps that ship and scale.

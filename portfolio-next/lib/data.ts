@@ -1,13 +1,13 @@
 export const SITE = {
   name: "Hamza Hussain Shah",
-  role: "Flutter & React Developer",
+  role: "Mobile Application Developer · Flutter & Full-Stack",
   email: "hamzahussainshaah@gmail.com",
   whatsapp: "https://wa.me/923175568197",
   github: "https://github.com/hamzahussainshah",
   linkedin: "https://www.linkedin.com/in/hamza-hussain-shah",
-  url: "https://hamzahussainshah.dev",
+  url: "https://portfolio-eight-delta-3irpgtcq7e.vercel.app",
   description:
-    "Flutter developer crafting beautiful, performant cross-platform mobile apps with Stacked CLI, Firebase, React & React Native.",
+    "Flutter developer building and shipping iOS & Android apps with Provider, Riverpod and Stacked, backed by Firebase, Node.js Cloud Functions and REST APIs. Also React Native and React.",
 } as const;
 
 export type Skill = {
@@ -29,9 +29,9 @@ export const skillGroups: SkillGroup[] = [
     label: "Mobile Development",
     caption: "Cross-platform iOS & Android — built to scale.",
     items: [
-      { icon: "⚡", name: "Flutter", desc: "Pixel-perfect cross-platform apps with Stacked CLI / MVVM architecture." },
-      { icon: "⚛", name: "React Native", desc: "Native iOS & Android experiences from a single JavaScript codebase." },
-      { icon: "🏗", name: "Clean Architecture", desc: "MVVM, dependency injection and testable, scalable code structure." },
+      { icon: "⚡", name: "Flutter & Dart", desc: "Production iOS & Android apps, from Figma to App Store and Google Play release." },
+      { icon: "🧠", name: "State Management", desc: "Provider, Riverpod, Stacked (MVVM) and GetX in Flutter; Redux Toolkit in React Native." },
+      { icon: "⚛", name: "React Native", desc: "Expo and React Native CLI apps for enterprise clients, with Redux Toolkit and REST APIs." },
       { icon: "📱", name: "Native iOS / Android", desc: "Platform channels, native modules and store-ready release builds." },
     ],
   },
@@ -41,9 +41,9 @@ export const skillGroups: SkillGroup[] = [
     caption: "Serverless, real-time, production-grade infrastructure.",
     items: [
       { icon: "🔥", name: "Firebase Suite", desc: "Auth, Firestore, Cloud Functions, FCM, Storage — full backend in days, not months." },
-      { icon: "☁️", name: "Cloud Integrations", desc: "REST APIs, serverless functions and 3rd-party service orchestration." },
+      { icon: "🟩", name: "Node.js Cloud Functions", desc: "TypeScript functions that proxy third-party REST APIs, keep keys off the device and push FCM alerts." },
+      { icon: "🔑", name: "REST APIs & Auth", desc: "REST integration, token auth, OTP, Google / Apple sign-in and secure storage of credentials." },
       { icon: "📡", name: "Real-time Systems", desc: "Live data sync, presence and chat using Firestore listeners & WebSockets." },
-      { icon: "🧱", name: "Scalable Architecture", desc: "Backend design that handles growth without painful rewrites later." },
     ],
   },
   {
@@ -70,13 +70,13 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     id: "performance",
-    label: "Optimization & Performance",
-    caption: "Fix the slow, the broken and the tangled.",
+    label: "Quality, Offline & Performance",
+    caption: "Apps that keep working on a slow connection, and keep working after release.",
     items: [
+      { icon: "📶", name: "Offline-first", desc: "Local data with SQLite / Drift and Hive; subscriptions and content that survive no-network and reconnect cleanly." },
+      { icon: "🧪", name: "Automated Testing", desc: "Unit, widget and golden tests — e.g. 58 tests with an end-to-end flow in Home Memory." },
       { icon: "🚀", name: "Performance Tuning", desc: "Cut startup time, smooth jank, shrink bundle size, profile builds." },
-      { icon: "🧹", name: "Refactoring", desc: "Untangle messy or AI-generated code into something maintainable." },
-      { icon: "🐛", name: "Production Debugging", desc: "Track down crashes, race conditions and elusive prod-only bugs." },
-      { icon: "📈", name: "Scalability Audits", desc: "Review architecture before traffic grows — not after it breaks." },
+      { icon: "🐛", name: "Production Debugging", desc: "Crashlytics-driven fixes for crashes, race conditions and prod-only bugs." },
     ],
   },
   {
@@ -107,11 +107,31 @@ export type Project = {
   accent: AccentKey;
   showcase: ShowcaseKind;
   images: { src: string; alt: string }[];
+  links?: { label: string; href: string }[];
 };
 
 export const projects: Project[] = [
   {
     num: "01",
+    kind: "Flutter App · Live on both stores",
+    title: "Calmo — Bedtime Stories",
+    description:
+      "A bedtime story app for kids that I designed, built and released on the App Store and Google Play. Narrated and animated stories with background audio, a 5-language UI including Arabic, sleep sounds, a night light and home-screen widgets. Subscriptions run on StoreKit and Play Billing and keep working offline.",
+    tags: ["Flutter", "Provider", "Firebase", "In-App Purchases"],
+    accent: "yellow",
+    showcase: "phones",
+    images: [
+      { src: "/images/calmo_animated.jpeg", alt: "Calmo animated stories" },
+      { src: "/images/calmo_stories.jpeg", alt: "Calmo home screen with bedtime stories" },
+      { src: "/images/calmo_readalong.jpeg", alt: "Calmo read-along mode" },
+    ],
+    links: [
+      { label: "App Store", href: "https://apps.apple.com/app/id6762999138" },
+      { label: "Google Play", href: "https://play.google.com/store/apps/details?id=com.dreamnight.dreamnight" },
+    ],
+  },
+  {
+    num: "02",
     kind: "Flutter App",
     title: "Munich Motor Works",
     description:
@@ -126,7 +146,7 @@ export const projects: Project[] = [
     ],
   },
   {
-    num: "02",
+    num: "03",
     kind: "Flutter App",
     title: "PayPause",
     description:
@@ -141,7 +161,7 @@ export const projects: Project[] = [
     ],
   },
   {
-    num: "03",
+    num: "04",
     kind: "Flutter App",
     title: "TouchifyMouse",
     description:
@@ -155,9 +175,13 @@ export const projects: Project[] = [
       { src: "/images/mobile-4-keyboard.png", alt: "TouchifyMouse Keyboard" },
       { src: "/images/mobile-5-media.png", alt: "TouchifyMouse Media" },
     ],
+    links: [
+      { label: "Google Play", href: "https://play.google.com/store/apps/details?id=com.touchifymouse.app" },
+      { label: "Website", href: "https://hamzahussainshah.github.io/touchifymouse/" },
+    ],
   },
   {
-    num: "04",
+    num: "05",
     kind: "Flutter App",
     title: "AuditionAid",
     description:
@@ -172,7 +196,7 @@ export const projects: Project[] = [
     ],
   },
   {
-    num: "05",
+    num: "06",
     kind: "Flutter App",
     title: "Love Diet",
     description:
@@ -187,7 +211,7 @@ export const projects: Project[] = [
     ],
   },
   {
-    num: "06",
+    num: "07",
     kind: "Flutter App",
     title: "Traiwel — Medical Tourism",
     description:
@@ -202,7 +226,7 @@ export const projects: Project[] = [
     ],
   },
   {
-    num: "07",
+    num: "08",
     kind: "Flutter App",
     title: "Ringtek — Phone & PBX System",
     description:
@@ -217,7 +241,7 @@ export const projects: Project[] = [
     ],
   },
   {
-    num: "08",
+    num: "09",
     kind: "Flutter App",
     title: "Quizler — Trivia Quiz",
     description:
@@ -235,24 +259,208 @@ export const projects: Project[] = [
 
 export const stats = [
   { num: "20", suffix: "+", label: "Apps Shipped" },
-  { num: "4", suffix: "+", label: "Years Experience" },
+  { num: "3", suffix: "+", label: "Years Experience" },
   { num: "Flutter", suffix: " & React", label: "Core Stack" },
   { num: "Firebase", suffix: " · AI", label: "Backend & Integrations" },
 ];
 
 export const highlights = [
-  { label: "Primary Stack", value: "Flutter · Dart · Stacked CLI" },
-  { label: "Mobile Platforms", value: "iOS · Android · React Native" },
-  { label: "Backend", value: "Firebase · Firestore · Cloud Functions" },
-  { label: "AI Integrations", value: "OpenAI · Claude · Voice & Vision APIs" },
+  { label: "Primary Stack", value: "Flutter · Dart · Provider · Riverpod · Stacked (MVVM)" },
+  { label: "Mobile Platforms", value: "iOS · Android · React Native (Expo)" },
+  { label: "Backend", value: "Firebase · Node.js Cloud Functions (TypeScript) · REST APIs" },
+  { label: "Data & Offline", value: "Firestore · SQLite / Drift · Hive · Redux Persist" },
+  { label: "Quality", value: "Unit, widget & golden tests · Crashlytics" },
+  { label: "Languages", value: "English · Arabic (RTL) UI · 5-language apps shipped" },
+  { label: "AI Integrations", value: "OpenAI · Claude · Gemini · Voice & Vision APIs" },
   { label: "Web", value: "React · Next.js · TypeScript" },
-  { label: "Architecture", value: "MVVM · Clean Code · REST APIs" },
-  { label: "Tools", value: "Git · Figma · VS Code · Android Studio" },
+  { label: "Tools", value: "Git · Figma · Postman · Xcode · Android Studio" },
+];
+
+export type Job = {
+  company: string;
+  role: string;
+  period: string;
+  place?: string;
+  points: string[];
+};
+
+export const experience: Job[] = [
+  {
+    company: "GST",
+    role: "Mobile Application Developer",
+    period: "Feb 2026 — Present",
+    points: [
+      "Build and maintain enterprise mobile apps in React Native and Flutter for clients in Saudi Arabia.",
+      "FATS (fixed-asset tracking): built features for Zebra RFID and barcode scanning, state in Redux Toolkit persisted on the device, REST API integration, and an English / Arabic (RTL) interface.",
+      "Join client requirement meetings and turn their feedback into change lists and releases.",
+    ],
+  },
+  {
+    company: "Patelnex",
+    role: "Senior Flutter Developer",
+    period: "Sep 2024 — Jan 2026",
+    place: "Mansehra, KPK, Pakistan",
+    points: [
+      "Built client Flutter apps from Figma to release, with Firebase and REST API integration.",
+    ],
+  },
+  {
+    company: "Deventia Tech",
+    role: "Junior Flutter Developer",
+    period: "Nov 2023 — Aug 2024",
+    place: "Mansehra, KPK, Pakistan",
+    points: [
+      "Built Flutter screens from Figma and wired them to Firebase and REST APIs on client projects.",
+    ],
+  },
+  {
+    company: "COMSATS University",
+    role: "BS Software Engineering",
+    period: "Mar 2020 — Jan 2024",
+    place: "Abbottabad, KPK, Pakistan",
+    points: [],
+  },
+];
+
+export type MiniProject = {
+  title: string;
+  kind: string;
+  description: string;
+  tags: string[];
+};
+
+// Apps without screenshots yet — shown as compact cards under the featured work.
+export const moreProjects: MiniProject[] = [
+  {
+    title: "Arena Football",
+    kind: "Flutter · Full-stack",
+    description:
+      "Live football scores and match alerts. A Node.js / TypeScript Cloud Functions backend calls the football REST API, caches results in Firestore and sends FCM alerts for goals, cards and kick-off — the API key never ships in the app.",
+    tags: ["Flutter", "Riverpod", "Node.js", "Cloud Functions"],
+  },
+  {
+    title: "Home Memory",
+    kind: "Flutter · Offline-first",
+    description:
+      "Remember where you stored things: build a 3D dollhouse of your home, record what is in every drawer and box, then search and see the exact spot highlighted. Local SQLite with Drift and 58 automated tests.",
+    tags: ["Flutter", "Riverpod", "Drift / SQLite", "Tests"],
+  },
+  {
+    title: "Flowline",
+    kind: "Flutter · FinTech",
+    description:
+      "Shared expenses with an audit trail no one can edit: every change is recorded, attributed, timestamped and sent to the group. QR group invites, deep links and push notifications.",
+    tags: ["Flutter", "Firestore", "Cloud Functions", "FCM"],
+  },
+  {
+    title: "FATS — Asset Tracking",
+    kind: "React Native · GST",
+    description:
+      "Fixed-asset tracking for enterprise clients: scan assets with Zebra RFID and barcode readers, with state kept in Redux Toolkit and persisted on the device.",
+    tags: ["React Native", "Redux Toolkit", "RFID / Barcode"],
+  },
+  {
+    title: "Ilm Quest",
+    kind: "Flutter · Education",
+    description:
+      "An Islamic knowledge quiz with a local SQLite question bank, audio, daily reminders, Google sign-in and leaderboards backed by Firebase.",
+    tags: ["Flutter", "Stacked", "Firebase", "SQLite"],
+  },
+  {
+    title: "Lost & Found",
+    kind: "Flutter · Community",
+    description:
+      "Report, find and return lost items, with map locations, push notifications and a multi-language UI.",
+    tags: ["Flutter", "Stacked", "Firebase", "Maps"],
+  },
+  {
+    title: "SecureTrace",
+    kind: "Flutter · Security",
+    description:
+      "Anti-theft phone tracking: battery-aware background GPS, a theft mode, location history on Google Maps, encrypted data and biometric lock.",
+    tags: ["Flutter", "Firebase", "Google Maps", "Background"],
+  },
+  {
+    title: "Talk & Translate",
+    kind: "Flutter · AI / Voice",
+    description:
+      "Speak and translate: speech-to-text, text-to-speech and on-device ML Kit translation that keeps working without a connection.",
+    tags: ["Flutter", "ML Kit", "Speech", "Hive"],
+  },
+  {
+    title: "TVH Loyalty",
+    kind: "Flutter · Retail",
+    description:
+      "A digital stamp card: customers collect stamps by QR code; admins allocate stamps, approve users, send offers and chat with customers.",
+    tags: ["Flutter", "Firebase", "Cloud Functions", "QR"],
+  },
+  {
+    title: "BookShare",
+    kind: "Flutter · Marketplace",
+    description: "Sell, buy, auction and donate books, with Firebase sign-in and a Firestore database.",
+    tags: ["Flutter", "Firebase", "Firestore"],
+  },
+  {
+    title: "Authenticator",
+    kind: "Flutter · Security",
+    description: "Cross-device login approval: UI plus API integration, with endpoints worked through in Postman.",
+    tags: ["Flutter", "REST API"],
+  },
+  {
+    title: "Food Ordering Apps",
+    kind: "Flutter · Food",
+    description:
+      "Two food apps: menu, cart, ordering and reviews, with OTP sign-up and live menus loaded from the API.",
+    tags: ["Flutter", "REST API", "Firebase"],
+  },
+  {
+    title: "Visage Inventory",
+    kind: "Flutter · Business",
+    description: "The mobile version of a web inventory system: products, sales and customers through the existing API.",
+    tags: ["Flutter", "REST API"],
+  },
+  {
+    title: "ODRs — Law Firm",
+    kind: "Flutter · Legal",
+    description: "Case management for a law firm: clients, case details and related paperwork.",
+    tags: ["Flutter", "REST API"],
+  },
+  {
+    title: "Book Store (Windows)",
+    kind: "Flutter Desktop",
+    description: "A Windows app for book inventory and invoice generation.",
+    tags: ["Flutter", "Windows", "Firebase"],
+  },
+  {
+    title: "Invoice Maker",
+    kind: "Flutter · Business",
+    description: "Create branded invoices and export or print them as PDF.",
+    tags: ["Flutter", "PDF"],
+  },
+  {
+    title: "All In One Calculator",
+    kind: "Flutter · Utility",
+    description: "Calculator, currency exchanger (via API), BMI calculator and unit converter in one app.",
+    tags: ["Flutter", "REST API"],
+  },
+  {
+    title: "FIT Solutions Website",
+    kind: "Web · Next.js",
+    description: "A bilingual English / Arabic company website with full RTL support, statically generated.",
+    tags: ["Next.js", "TypeScript", "Tailwind", "Arabic RTL"],
+  },
+  {
+    title: "Online Quran Scholars",
+    kind: "Web · React",
+    description: "Website for an online Quran academy with an EmailJS contact form, hosted on Firebase.",
+    tags: ["React", "Vite", "Firebase Hosting"],
+  },
 ];
 
 export const navLinks = [
   { href: "#services", label: "Services" },
   { href: "#projects", label: "Work" },
+  { href: "#experience", label: "Experience" },
   { href: "#skills", label: "Skills" },
   { href: "#about", label: "About" },
   { href: "#contact", label: "Contact" },
