@@ -45,7 +45,7 @@ const socials: Social[] = [
   },
   {
     label: "WhatsApp",
-    handle: "+92 317 5568197",
+    handle: "+966 53 769 3643",
     href: SITE.whatsapp,
     icon: (
       <svg viewBox="0 0 24 24" fill="currentColor">

@@ -2,7 +2,7 @@ export const SITE = {
   name: "Hamza Hussain Shah",
   role: "Software Engineer · Mobile Application Developer · Flutter & Full-Stack",
   email: "hamzahussainshaah@gmail.com",
-  whatsapp: "https://wa.me/923175568197",
+  whatsapp: "https://wa.me/966537693643",
   github: "https://github.com/hamzahussainshah",
   linkedin: "https://www.linkedin.com/in/hamza-hussain-shah",
   url: "https://portfolio-eight-delta-3irpgtcq7e.vercel.app",
