@@ -55,8 +55,14 @@ export function Projects() {
             </div>
           </article>
         ))}
-        {/* Closing card; spans 2 columns on large screens to fill the last row of 19 cards. */}
-        <div className="flex flex-col justify-center bg-bg-2 p-7 lg:col-span-2 lg:p-10">
+        {/* Closing card; spans whatever is left of the last row so the grid has no empty cells. */}
+        <div
+          className={`flex flex-col justify-center bg-bg-2 p-7 lg:p-10 ${
+            moreProjects.length % 2 === 0 ? "sm:col-span-2" : ""
+          } ${
+            ["lg:col-span-3", "lg:col-span-2", "lg:col-span-1"][moreProjects.length % 3]
+          }`}
+        >
           <p className="mb-5 max-w-lg text-[15px] leading-[1.7] text-muted">
             Screenshots and code walkthroughs for any of these are available on request —
             happy to go through one in an interview.

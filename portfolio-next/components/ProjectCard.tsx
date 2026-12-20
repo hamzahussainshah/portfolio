@@ -9,6 +9,7 @@ const accentVar: Record<AccentKey, string> = {
   pink: "oklch(72% 0.18 330)",
   red: "oklch(60% 0.22 20)",
   yellow: "oklch(80% 0.18 85)",
+  blue: "oklch(66% 0.18 260)",
 };
 
 type Props = { project: Project; index: number };

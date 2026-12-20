@@ -96,7 +96,7 @@ export const skillGroups: SkillGroup[] = [
 export const skills: Skill[] = skillGroups.flatMap((g) => g.items);
 
 export type ShowcaseKind = "phones" | "wide" | "single";
-export type AccentKey = "teal" | "orange" | "purple" | "pink" | "red" | "yellow";
+export type AccentKey = "teal" | "orange" | "purple" | "pink" | "red" | "yellow" | "blue";
 
 export type Project = {
   num: string;
@@ -132,6 +132,25 @@ export const projects: Project[] = [
   },
   {
     num: "02",
+    kind: "Flutter App · Live on the App Store",
+    title: "Lost and Found — Find & Return",
+    description:
+      "A community app for getting lost things back, which I built end to end and released on the App Store. Post a lost or found item with photos and a map pin, browse nearby items with filters, get possible-match alerts and chat in the app to arrange the return. Node.js Cloud Functions on Firestore triggers send push notifications for messages, alerts and reports; blocking, reporting and admin review keep it safe. Translated into 20 languages, including Arabic, with unit, golden and integration tests.",
+    tags: ["Flutter", "Stacked", "Firebase", "Cloud Functions"],
+    accent: "blue",
+    showcase: "phones",
+    images: [
+      { src: "/images/lostfound_home.jpeg", alt: "Lost and Found home feed of nearby items" },
+      { src: "/images/lostfound_details.jpeg", alt: "Lost and Found item details with map" },
+      { src: "/images/lostfound_chat.jpeg", alt: "Lost and Found in-app chat to return an item" },
+    ],
+    links: [
+      { label: "App Store", href: "https://apps.apple.com/app/id6832242985" },
+      { label: "Website", href: "https://lost-and-found-86d57.web.app/" },
+    ],
+  },
+  {
+    num: "03",
     kind: "Flutter App",
     title: "Munich Motor Works",
     description:
@@ -146,7 +165,7 @@ export const projects: Project[] = [
     ],
   },
   {
-    num: "03",
+    num: "04",
     kind: "Flutter App",
     title: "PayPause",
     description:
@@ -161,7 +180,7 @@ export const projects: Project[] = [
     ],
   },
   {
-    num: "04",
+    num: "05",
     kind: "Flutter App",
     title: "TouchifyMouse",
     description:
@@ -181,7 +200,7 @@ export const projects: Project[] = [
     ],
   },
   {
-    num: "05",
+    num: "06",
     kind: "Flutter App",
     title: "AuditionAid",
     description:
@@ -196,7 +215,7 @@ export const projects: Project[] = [
     ],
   },
   {
-    num: "06",
+    num: "07",
     kind: "Flutter App",
     title: "Love Diet",
     description:
@@ -211,7 +230,7 @@ export const projects: Project[] = [
     ],
   },
   {
-    num: "07",
+    num: "08",
     kind: "Flutter App",
     title: "Traiwel — Medical Tourism",
     description:
@@ -226,7 +245,7 @@ export const projects: Project[] = [
     ],
   },
   {
-    num: "08",
+    num: "09",
     kind: "Flutter App",
     title: "Ringtek — Phone & PBX System",
     description:
@@ -241,7 +260,7 @@ export const projects: Project[] = [
     ],
   },
   {
-    num: "09",
+    num: "10",
     kind: "Flutter App",
     title: "Quizler — Trivia Quiz",
     description:
@@ -377,13 +396,6 @@ export const moreProjects: MiniProject[] = [
     description:
       "An Islamic knowledge quiz with a local SQLite question bank, audio, daily reminders, Google sign-in and leaderboards backed by Firebase.",
     tags: ["Flutter", "Stacked", "Firebase", "SQLite"],
-  },
-  {
-    title: "Lost & Found",
-    kind: "Flutter · Community",
-    description:
-      "Report, find and return lost items, with map locations, push notifications and a multi-language UI.",
-    tags: ["Flutter", "Stacked", "Firebase", "Maps"],
   },
   {
     title: "SecureTrace",
