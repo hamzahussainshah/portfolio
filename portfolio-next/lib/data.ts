@@ -132,10 +132,10 @@ export const projects: Project[] = [
   },
   {
     num: "02",
-    kind: "Flutter App · Live on the App Store",
+    kind: "Flutter App · Client · Live on the App Store",
     title: "Lost and Found — Find & Return",
     description:
-      "A community app for getting lost things back, which I built end to end and released on the App Store. Post a lost or found item with photos and a map pin, browse nearby items with filters, get possible-match alerts and chat in the app to arrange the return. Node.js Cloud Functions on Firestore triggers send push notifications for messages, alerts and reports; blocking, reporting and admin review keep it safe. Translated into 20 languages, including Arabic, with unit, golden and integration tests.",
+      "A community app for getting lost things back, which I built end to end for a client and released on the App Store under the client's name. Post a lost or found item with photos and a map pin, browse nearby items with filters, get possible-match alerts and chat in the app to arrange the return. Node.js Cloud Functions on Firestore triggers send push notifications for messages, alerts and reports; blocking, reporting and admin review keep it safe. Translated into 20 languages, including Arabic, with unit, golden and integration tests.",
     tags: ["Flutter", "Stacked", "Firebase", "Cloud Functions"],
     accent: "blue",
     showcase: "phones",
