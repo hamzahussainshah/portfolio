@@ -196,6 +196,7 @@ export const projects: Project[] = [
     ],
     links: [
       { label: "Google Play", href: "https://play.google.com/store/apps/details?id=com.touchifymouse.app" },
+      { label: "Microsoft Store", href: "https://apps.microsoft.com/detail/9N22ZQXBXW7H" },
       { label: "Website", href: "https://hamzahussainshah.github.io/touchifymouse/" },
     ],
   },
